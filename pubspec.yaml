@@ -1,0 +1,39 @@
+name: freezed
+description: >
+  Code generation for immutable classes that has a simple syntax/API without
+  compromising on the features.
+version: 4.0.0-dev.3
+publish_to: none
+repository: https://github.com/rrousselGit/freezed
+issue_tracker: https://github.com/rrousselGit/freezed/issues
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  analyzer: ^13.3.0
+  build: ">=4.0.6 <5.0.0"
+  build_config: ^1.3.0
+  collection: ^1.19.1
+  meta: ^1.18.3
+  source_gen: ">=4.2.3 <5.0.0"
+  freezed_annotation:
+    git: https://github.com/kumsumit/freezed_annotation.git
+  json_annotation: ^4.12.0
+  dart_style: ^3.1.9
+  pub_semver: ^2.2.0
+  analyzer_buffer: ^0.3.3
+
+dev_dependencies:
+  json_serializable: ^6.14.0
+  build_test: ^3.5.15
+  build_runner: ^2.15.0
+  test: ^1.31.1
+  matcher: ^0.12.20
+  source_gen_test: ^1.3.6
+  expect_error: ^1.0.15
+  flutter:
+    sdk: flutter
+
+  # To support "downgrade" checks due to a transitive dependency not handling it correctly
+  file: '>=7.0.1'
